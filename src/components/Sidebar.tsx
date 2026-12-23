@@ -88,6 +88,7 @@ import {
   Timer,
   Wrench,
   Activity,
+  FileUp,
 } from 'lucide-react';
 import { MenuItemId, NavItem } from '../types';
 import { NAV_ITEMS } from '../data/mockData';
@@ -184,6 +185,7 @@ const ICON_MAP: Record<string, React.ReactNode> = {
   Timer: <Timer className="w-3.5 h-3.5" />,
   Wrench: <Wrench className="w-3.5 h-3.5" />,
   Activity: <Activity className="w-3.5 h-3.5" />,
+  FileUp: <FileUp className="w-3.5 h-3.5" />,
 };
 
 export const Sidebar: React.FC<SidebarProps> = ({
