@@ -22,9 +22,9 @@ import {
 // 11. 审批中心（我的申请、审批配置）
 // 12. 客服后台（客服配置、会话记录、业务客服、系统客服、投诉/建议）
 // 13. 积分管理
-// 14. AI资源（知识库资料上传、文件管理、文件解析、图库管理、发音词典、音色管理、知识库、产品数据提取、基础提示词、大模型配置）
+// 14. AI资源（知识库资料上传、文件解析、图库管理、发音词典、音色管理、知识库、产品数据提取、基础提示词、大模型配置）
 // 15. 运行概览
-// 16. 基础设施（内容分类、代码生成、代码生成案例、数据源配置、表单构建、API 接口、API 日志、WebSocket、定时任务、配置管理、集群配置、App版本管理、监控中心）
+// 16. 基础设施（内容分类、文件管理、代码生成、代码生成案例、数据源配置、表单构建、API 接口、API 日志、WebSocket、定时任务、配置管理、集群配置、App版本管理、监控中心）
 export const NAV_ITEMS: NavItem[] = [
   {
     id: 'national-data',
@@ -170,7 +170,6 @@ export const NAV_ITEMS: NavItem[] = [
     hasDropdown: true,
     children: [
       { id: 'ai-resources/kb-upload', title: '知识库资料上传', iconName: 'FileUp' },
-      { id: 'ai-resources/files', title: '文件管理', iconName: 'FolderOpen' },
       { id: 'ai-resources/file-parsing', title: '文件解析', iconName: 'FileSearch' },
       { id: 'ai-resources/gallery', title: '图库管理', iconName: 'Images' },
       { id: 'ai-resources/pronunciation', title: '发音词典', iconName: 'Languages' },
@@ -193,6 +192,7 @@ export const NAV_ITEMS: NavItem[] = [
     hasDropdown: true,
     children: [
       { id: 'infrastructure/content-categories', title: '内容分类', iconName: 'Tags' },
+      { id: 'infrastructure/files', title: '文件管理', iconName: 'FolderOpen' },
       { id: 'infrastructure/code-gen', title: '代码生成', iconName: 'Code2' },
       { id: 'infrastructure/code-gen-examples', title: '代码生成案例', iconName: 'FileCode2' },
       { id: 'infrastructure/datasource', title: '数据源配置', iconName: 'HardDrive' },
