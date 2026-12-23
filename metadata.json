@@ -1,0 +1,6 @@
+{
+  "name": "SalesBoost AI 后台管理系统",
+  "description": "SalesBoost AI 培训运营与AI陪练中台管理系统，支持全国数据、区域数据、BA运营分析、产品和类目管理、任务管理、在线课件与AI陪练等全套运营模块。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
